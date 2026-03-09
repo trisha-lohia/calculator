@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="style.css" />
+		<title>Simple Calculator</title>
+	</head>
+	<body>
+		<div id="dark-mode-container">
+			<input type="checkbox" name="dark-mode" id="dark-mode" />
+			<label for="dark-mode" id="dm-label"></label>
+		</div>
+		<div id="container">
+			<div id="display">
+				<input id="display-box" readonly />
+			</div>
+			<div id="keys">
+				<div class="row" id="first-row">
+					<button class="btn first-row-btns extra-btns" id="clear">AC</button>
+					<button class="btn first-row-btns extra-btns" id="delete">Del</button>
+					<button class="btn first-row-btns extra-btns" id="decimal">.</button>
+					<button class="btn first-row-btns operator" id="divide">/</button>
+				</div>
+				<div class="row" id="second-row">
+					<button class="btn second-row-btns number" id="7">7</button>
+					<button class="btn second-row-btns number" id="8">8</button>
+					<button class="btn second-row-btns number" id="9">9</button>
+					<button class="btn second-row-btns operator" id="multiply">*</button>
+				</div>
+				<div class="row" id="third-row">
+					<button class="btn third-row-btns number" id="4">4</button>
+					<button class="btn third-row-btns number" id="5">5</button>
+					<button class="btn third-row-btns number" id="6">6</button>
+					<button class="btn third-row-btns operator" id="substract">-</button>
+				</div>
+				<div class="row" id="fourth-row">
+					<button class="btn third-row-btns number" id="1">1</button>
+					<button class="btn third-row-btns number" id="2">2</button>
+					<button class="btn third-row-btns number" id="3">3</button>
+					<button class="btn third-row-btns operator" id="add">+</button>
+				</div>
+				<div class="row" id="fifth-row">
+					<button class="btn third-row-btns extra-btns" id="scientific">SC</button>
+					<button class="btn third-row-btns number" id="0">0</button>
+					<button class="btn third-row-btns operator" id="equals">=</button>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
